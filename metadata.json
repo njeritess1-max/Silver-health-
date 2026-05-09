@@ -1,0 +1,8 @@
+{
+  "name": "SilverCare Resources",
+  "description": "A accessible health education hub for elderly patients, featuring clinician-led videos and webinars.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
